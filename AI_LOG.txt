@@ -1,0 +1,3 @@
+Used Promise.all for parallel API calls
+Used try-catch for error handling
+Used dotenv for API key security
